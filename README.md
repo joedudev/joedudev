@@ -104,16 +104,16 @@ I am actively involved in web development education and local community building
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/6317194bc017e1398a7531d73d684661bfe94322)
-2. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/ba2d0daf62c82b8b7d297e73fa54c6f8e8fa3ff5)
-3. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/ec78b56b3efebfa360e8e1367e00d199f5a7a86f)
-4. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/688875124d989299350e1dda1e9e59c590ffe128)
-5. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/7024e8140e6ac47f4008af94dfe2dca60f21dde4)
-6. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/0c98c8dbfa3f86403e047f72525e7caca507abaa)
-7. 🎉 Created a new branch greeting-builder in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/tree/greeting-builder)
-8. 🎉 Created a new branch main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/tree/main)
-9. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/d0f5e188cf7062f9a99529a4be50765a744c0034)
-10. 🗑️ Deleted a branch greeting-builder in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects)
+1. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/88239ee4551e34fdfa82c5d2aefc348173ebc827)
+2. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/1fd3b20f5c8bb7d0d86f7c9340d3a4e7a3b7e381)
+3. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/6317194bc017e1398a7531d73d684661bfe94322)
+4. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/ba2d0daf62c82b8b7d297e73fa54c6f8e8fa3ff5)
+5. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/ec78b56b3efebfa360e8e1367e00d199f5a7a86f)
+6. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/688875124d989299350e1dda1e9e59c590ffe128)
+7. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/7024e8140e6ac47f4008af94dfe2dca60f21dde4)
+8. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/0c98c8dbfa3f86403e047f72525e7caca507abaa)
+9. 🎉 Created a new branch greeting-builder in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/tree/greeting-builder)
+10. 🎉 Created a new branch main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/tree/main)
 <!--END_SECTION:activity-->
 
 <!--RECENT_ACTIVITY:last_update-->
