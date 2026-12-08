@@ -104,16 +104,16 @@ I am actively involved in web development education and local community building
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🌍 Made repository public [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo)
-2. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/88239ee4551e34fdfa82c5d2aefc348173ebc827)
-3. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/1fd3b20f5c8bb7d0d86f7c9340d3a4e7a3b7e381)
-4. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/6317194bc017e1398a7531d73d684661bfe94322)
-5. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/ba2d0daf62c82b8b7d297e73fa54c6f8e8fa3ff5)
-6. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/ec78b56b3efebfa360e8e1367e00d199f5a7a86f)
-7. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/688875124d989299350e1dda1e9e59c590ffe128)
-8. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/7024e8140e6ac47f4008af94dfe2dca60f21dde4)
-9. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/0c98c8dbfa3f86403e047f72525e7caca507abaa)
-10. 🎉 Created a new branch greeting-builder in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/tree/greeting-builder)
+1. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/3bc533042d76c157a83ec714df1a5fc1d2227690)
+2. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/583402b3c65710ac57dba14a36df8af228a3f1ad)
+3. 🌍 Made repository public [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo)
+4. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/88239ee4551e34fdfa82c5d2aefc348173ebc827)
+5. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/1fd3b20f5c8bb7d0d86f7c9340d3a4e7a3b7e381)
+6. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/6317194bc017e1398a7531d73d684661bfe94322)
+7. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/ba2d0daf62c82b8b7d297e73fa54c6f8e8fa3ff5)
+8. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/ec78b56b3efebfa360e8e1367e00d199f5a7a86f)
+9. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/688875124d989299350e1dda1e9e59c590ffe128)
+10. 📝 Committed to main in [joedudev/curso-dom-js-platzi](https://github.com/joedudev/curso-dom-js-platzi/commit/7024e8140e6ac47f4008af94dfe2dca60f21dde4)
 <!--END_SECTION:activity-->
 
 <!--RECENT_ACTIVITY:last_update-->
