@@ -104,16 +104,16 @@ I am actively involved in web development education and local community building
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR #1 in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/pull/1)
-2. 📥 Opened PR #1 in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/pull/1)
-3. 🎉 Created a new branch joedu-indev in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/tree/joedu-indev)
-4. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/3bc533042d76c157a83ec714df1a5fc1d2227690)
-5. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/583402b3c65710ac57dba14a36df8af228a3f1ad)
-6. 🌍 Made repository public [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo)
-7. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/88239ee4551e34fdfa82c5d2aefc348173ebc827)
-8. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/1fd3b20f5c8bb7d0d86f7c9340d3a4e7a3b7e381)
-9. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/6317194bc017e1398a7531d73d684661bfe94322)
-10. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/ba2d0daf62c82b8b7d297e73fa54c6f8e8fa3ff5)
+1. 📝 Committed to joedu-indev in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/4ea50df7791ac52025f5547e8d526e84a8580d28)
+2. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/1d628fca1d088361439990818ed46798350fd2d2)
+3. 🔀 Merged PR #1 in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/pull/1)
+4. 📥 Opened PR #1 in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/pull/1)
+5. 🎉 Created a new branch joedu-indev in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/tree/joedu-indev)
+6. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/3bc533042d76c157a83ec714df1a5fc1d2227690)
+7. 📝 Committed to main in [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo/commit/583402b3c65710ac57dba14a36df8af228a3f1ad)
+8. 🌍 Made repository public [joedudev/yoloveo-catalogo](https://github.com/joedudev/yoloveo-catalogo)
+9. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/88239ee4551e34fdfa82c5d2aefc348173ebc827)
+10. 📝 Committed to main in [joedudev/javascript-roadmap-projects](https://github.com/joedudev/javascript-roadmap-projects/commit/1fd3b20f5c8bb7d0d86f7c9340d3a4e7a3b7e381)
 <!--END_SECTION:activity-->
 
 <!--RECENT_ACTIVITY:last_update-->
